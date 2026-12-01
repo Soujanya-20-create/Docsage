@@ -1,4 +1,4 @@
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 # Tesseract is what reads scanned PDFs and images.
 RUN apt-get update \
